@@ -1,0 +1,16 @@
+# Keep player data, game binaries and machine-specific files out of commits.
+*.memory
+*.lnk
+*.dll
+*.exe
+*.pdb
+*.log
+*.jsonl
+BepInEx/
+dotnet/
+*_Data/
+经营记录/
+__pycache__/
+*.part
+.env
+.vs/
