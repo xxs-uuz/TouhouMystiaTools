@@ -59,6 +59,6 @@ $game = Read-Host '请输入游戏安装目录的完整路径'
 
 ## 致谢
 
-这个项目的部分功能建立在 [MetaMystia](https://github.com/MetaMystia/MetaMystia) 提供的模组框架和运行环境之上，感谢 MetaMystia 项目以及它的开发者为东方夜雀食堂模组生态做出的工作。
+这个项目的功能实现建立在 [MetaMystia](https://github.com/MetaMystia/MetaMystia) 项目提供的控制台指令框架上，感谢 MetaMystia 项目开发者的工作。
 
 [izakaya.cc](https://izakaya.cc/) 的菜谱、食材和客人数据，以及对应的开源项目 [touhou-mystia-izakaya-assistant](https://github.com/AnYiEE/touhou-mystia-izakaya-assistant) 给菜单、库存和经营逻辑提供了重要参考。感谢相关项目和开发者公开整理可用资料。
